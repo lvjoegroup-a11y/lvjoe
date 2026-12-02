@@ -1,93 +1,273 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lvzhoudev.com/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/showcase/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/showcase/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/showcase/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/showcase/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/showcase/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/showcase/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/showcase/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/showcase/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/news/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/news/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/about/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/about/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/about/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/about/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/contact/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/contact/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/contact/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/contact/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/gypsum-board-production-line/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-board-production-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-board-production-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-board-production-line/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/gypsum-board-production-line/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-board-production-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-board-production-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-board-production-line/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/paperless-gypsum-board-line/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/paperless-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/paperless-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/paperless-gypsum-board-line/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/paperless-gypsum-board-line/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/paperless-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/paperless-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/paperless-gypsum-board-line/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/gypsum-powder-production-line/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-powder-production-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-powder-production-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-powder-production-line/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/gypsum-powder-production-line/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-powder-production-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-powder-production-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-powder-production-line/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/alpha-gypsum-plant/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/alpha-gypsum-plant/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/alpha-gypsum-plant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/alpha-gypsum-plant/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/alpha-gypsum-plant/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/alpha-gypsum-plant/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/alpha-gypsum-plant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/alpha-gypsum-plant/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/decorative-gypsum-board-line/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/decorative-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/decorative-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/decorative-gypsum-board-line/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/decorative-gypsum-board-line/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/decorative-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/decorative-gypsum-board-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/decorative-gypsum-board-line/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/products/gypsum-block-mold-box-line/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-block-mold-box-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-block-mold-box-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-block-mold-box-line/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/products/gypsum-block-mold-box-line/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/products/gypsum-block-mold-box-line/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/products/gypsum-block-mold-box-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/products/gypsum-block-mold-box-line/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/news/guizhou-paperless-line-startup/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/guizhou-paperless-line-startup/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/guizhou-paperless-line-startup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/guizhou-paperless-line-startup/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/news/guizhou-paperless-line-startup/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/guizhou-paperless-line-startup/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/guizhou-paperless-line-startup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/guizhou-paperless-line-startup/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/saudi-qassim-board-line-commissioned/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/news/saudi-qassim-board-line-commissioned/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/saudi-qassim-board-line-commissioned/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/" />
   </url>
   <url>
     <loc>https://lvzhoudev.com/news/oman-large-format-line-handover/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/oman-large-format-line-handover/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/oman-large-format-line-handover/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/oman-large-format-line-handover/" />
+  </url>
+  <url>
+    <loc>https://lvzhoudev.com/zh/news/oman-large-format-line-handover/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lvzhoudev.com/news/oman-large-format-line-handover/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lvzhoudev.com/zh/news/oman-large-format-line-handover/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lvzhoudev.com/news/oman-large-format-line-handover/" />
   </url>
 </urlset>
