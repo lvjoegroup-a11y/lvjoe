@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>LVJOE News</title>
+    <link>https://lvzhoudev.com/news/</link>
+    <description>Project updates and technical notes on gypsum board and gypsum powder production lines.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 02 Dec 2026 07:00:46 GMT</lastBuildDate>
+    <item>
+      <title>From 2 to 50 million m²/y: how capacity decides the line you actually build</title>
+      <link>https://lvzhoudev.com/news/gypsum-board-line-capacity-selection/</link>
+      <guid isPermaLink="true">https://lvzhoudev.com/news/gypsum-board-line-capacity-selection/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Capacity is not a dial. Moving up a tier changes forming speed, kiln length, board width and the utilities the plant must supply — and it decides how much of the line belongs in phase one.</description>
+    </item>
+    <item>
+      <title>10 million m²/y paperless board line commissioned in Saudi Arabia</title>
+      <link>https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/</link>
+      <guid isPermaLink="true">https://lvzhoudev.com/news/saudi-qassim-board-line-commissioned/</guid>
+      <pubDate>Fri, 15 Sep 2023 00:00:00 GMT</pubDate>
+      <description>The first of two paperless board lines at the Qassim site entered production, supported by 200,000 t/y gypsum powder lines.</description>
+    </item>
+    <item>
+      <title>25 million m²/y paperless line handed over in Oman</title>
+      <link>https://lvzhoudev.com/news/oman-large-format-line-handover/</link>
+      <guid isPermaLink="true">https://lvzhoudev.com/news/oman-large-format-line-handover/</guid>
+      <pubDate>Wed, 20 Apr 2022 00:00:00 GMT</pubDate>
+      <description>A large-format paperless fiber board line completed performance verification and entered operation at the client site.</description>
+    </item>
+    <item>
+      <title>First 30 million m²/y paperless fiber gypsum board line starts up</title>
+      <link>https://lvzhoudev.com/news/guizhou-paperless-line-startup/</link>
+      <guid isPermaLink="true">https://lvzhoudev.com/news/guizhou-paperless-line-startup/</guid>
+      <pubDate>Tue, 30 Jun 2020 00:00:00 GMT</pubDate>
+      <description>The line in Guizhou started up with material in June 2020, twelve months after construction began, using phosphogypsum as its raw material.</description>
+    </item>
+  </channel>
+</rss>
